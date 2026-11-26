@@ -1,0 +1,13 @@
+node_modules
+.next
+out
+dist
+data
+.git
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+Dockerfile
+docker-compose.yml

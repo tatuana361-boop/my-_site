@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-pt), "Segoe UI", sans-serif;
+  --font-serif: var(--font-slab), Georgia, "Times New Roman", serif;
+  --color-navy: #0b1e35;
+  --color-navy-mid: #12314f;
+  --color-navy-light: #1a3f63;
+  --color-gold: #c9a15a;
+  --color-gold-dark: #b6893f;
+  --color-gold-ink: #6e4e1c;
+  --color-ink: #1f2733;
+  --color-muted: #4a5563;
+  --color-mist: #f4f6f9;
+  --color-line: #e3e8ef;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
+}
+
+body {
+  background: #ffffff;
+  color: #1f2733;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: #c9a15a;
+  color: #0b1e35;
+}
+
+:focus-visible {
+  outline: 2px solid #c9a15a;
+  outline-offset: 3px;
+}
+
+:focus:not(:focus-visible) {
+  outline: none;
+}
+
+.navy-surface {
+  background-color: #0b1e35;
+  background-image:
+    radial-gradient(circle at 92% 8%, rgba(201, 161, 90, 0.16), transparent 26%),
+    radial-gradient(circle at 4% 96%, rgba(26, 63, 99, 0.95), transparent 42%),
+    linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: auto, auto, 52px 52px, 52px 52px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 80;
+  background: #c9a15a;
+  color: #0b1e35;
+  padding: 0.75rem 1rem;
+  font-weight: 700;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
